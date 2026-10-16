@@ -363,7 +363,6 @@ public class WhimsyKey : Actor
 
             if (OnGround())
             {
-                Logger.Error("Whimsy Key Debug", $"{Position}");
                 float target2 = 0;
                 if (!optimizedKeyAtRest)
                 {
