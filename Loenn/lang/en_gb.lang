@@ -288,7 +288,7 @@ entities.LylyraHelper/DashActivatedDustBunnies/Rotate.attributes.description.Das
 #Set Flag States On Respawn Trigger
 
 triggers.LylyraHelper/SS2024/SetFlagStatesOnRespawnTrigger.placements.name.main=Set Flag States On Respawn Trigger
-triggers.LylyraHelper/SS2024/SetFlagStatesOnRespawnTrigger.placements.description.main=When touched, this trigger will record the status of a set of specified session flags as they were in that moment.\nWhenenever the player respawns, the session flags are reset to the recorded state.\nExtremely useful for maps that make use of toggled flag triggered mechanics in which the player will regularly navigate the room with both versions of the flag set (for example, a map with a room which can be either underwater or above water).
+triggers.LylyraHelper/SS2024/SetFlagStatesOnRespawnTrigger.placements.description.main=When touched, this trigger will record the status of a set of specified session flags as they were in that moment.\nWhenenever the player respawns, the session flags are reset to the recorded state.\nExtremely useful for maps that make use of toggled flag triggered mechanics in which the player will regularly navigate the room with both versions of the flag set \n(for example, a map with a room which can be either underwater or above water).
 triggers.LylyraHelper/SS2024/SetFlagStatesOnRespawnTrigger.attributes.description.flags=The set of flags to monitor and record states for when this trigger is entered.
 
 #SMW Key / Whimsy Key
@@ -302,7 +302,7 @@ entities.LylyraHelper/SS2024/WhimsyKey.attributes.description.optimized=Reduces 
 #Mute Sound Source Trigger
 
 triggers.LylyraHelper/MuteSoundSourceTrigger.placements.name.main=Mute Sound Source Trigger
-triggers.LylyraHelper/MuteSoundSourceTrigger.placements.description.main=Mutes audio sources that play via SoundSource.cs, such as Kevin Blocks.\nBasically removes most sounds that VivHelper's Audio Muter does not.\nDoes not work on generic Audio calls, this is specifically for Sound Sources.\nSomething counts a s a soundsource if it emits purple circles while viewing debug hitboxes.
+triggers.LylyraHelper/MuteSoundSourceTrigger.placements.description.main=Mutes audio sources that play via SoundSource.cs, such as Kevin Blocks.\nBasically removes most sounds that VivHelper's Audio Muter does not.\nDoes not work on generic Audio calls, this is specifically for Sound Sources.\n\nSomething counts as a SoundSource if it emits purple circles while viewing debug hitboxes.
 triggers.LylyraHelper/MuteSoundSourceTrigger.attributes.description.unmute=If checked, will unmute previously muted sound(s).
 triggers.LylyraHelper/MuteSoundSourceTrigger.attributes.description.sound=The sound(s) to mute or unmute. You may specify multiple sounds using commas.\nExample: event:/game/06_reflection/crushblock_move_loop,event:/game/06_reflection/crushblock_move_loop_covert\n\nSounds that you specify will be added/removed from a persistent session list.
 triggers.LylyraHelper/MuteSoundSourceTrigger.attributes.description.muteActiveSourcesOnEnter=If checked, the game will attempt to forcibly mute active sound sources making the sound that you want muted when the trigger is entered.\nHas no effect if unmute is also checked.
@@ -318,13 +318,13 @@ entities.LylyraHelper/KuwaharaBlurController.attributes.description.oneTime=If t
 #Disable Entity Preservation Trigger
 
 triggers.LylyraHelper/DisableEntityPreservationTrigger.placements.name.main=Disable Entity Preservation Trigger
-triggers.LylyraHelper/DisableEntityPreservationTrigger.placements.description.main=A trigger that once touched, disables the esoteric tech known as "Entity Preservation", a frame perfect trick that allows a player to die on the frame a temporarily existing entity spawns to bring it into the room upon respawn.\nVery useful if you are making a map with entities that spawn other entities, such as LylyraHelper's Slicers, FrostHelper's GrowBlocks, and many many more.
+triggers.LylyraHelper/DisableEntityPreservationTrigger.placements.description.main=A trigger that once touched, disables the esoteric tech known as "Entity Preservation",\na frame perfect trick that allows a player to die on the frame a temporarily existing entity spawns to bring it into the room upon respawn.\nVery useful if you are making a map with entities that spawn other entities, such as LylyraHelper's Slicers, FrostHelper's GrowBlocks, and many many more.
 triggers.LylyraHelper/DisableEntityPreservationTrigger.attributes.description.activate=If checked, disables Entity Preservation upon touching this trigger. If not checked, reenables Entity Preservation instead.
 
 #Set Cursed Status Trigger
 
 triggers.LylyraHelper/SSC2024/SetCursedStatusTrigger.placements.name.main=Cursed Status Trigger
-triggers.LylyraHelper/SSC2024/SetCursedStatusTrigger.placements.description.main=A trigger that "curses" the player with death upon the completion of their next dash, or removes the "cursed" status, depending on which state you set. Same cursed status as a cursed refill. Can be used to remove the cursed status for cutscenes and teleports.
+triggers.LylyraHelper/SSC2024/SetCursedStatusTrigger.placements.description.main=A trigger that "curses" the player with death upon the completion of their next dash, or removes the "cursed" status, depending on which state you set.\n\nSame cursed status as a cursed refill. Can be used to remove the cursed status for cutscenes and teleports.
 triggers.LylyraHelper/SSC2024/SetCursedStatusTrigger.attributes.description.curse=If checked, applies the Cursed status. If unchecked, removes the Cursed status.
 triggers.LylyraHelper/SSC2024/SetCursedStatusTrigger.attributes.description.oneTime=If checked, this trigger deletes itself upon being used. This will not stop the trigger from respawning if the room is reloaded or reentered.
 
