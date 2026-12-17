@@ -171,8 +171,8 @@ entities.LylyraHelper/SlicerController.attributes.description.sliceableEntityTyp
 
 #Dependency Trigger
 
-triggers.LylyraHelper/AddSlicerTrigger.placements.name.main=Dependency Trigger
-triggers.LylyraHelper/AddSlicerTrigger.placements.description.main=Sets a Session flag if a dependency is loaded.\nUseful if you want to make a map that has optional or even secret dependencies.\nFor instance, a map where you want to warn the player if another mod can interfere with the intended experience such as a visual mod.\nAlternatively, become Psycho Mantis and use this to make dialog or cutscenes only if another mod is currently active.
+triggers.LylyraHelper/DependencyTrigger.placements.name.main=Dependency Trigger
+triggers.LylyraHelper/DependencyTrigger.placements.description.main=Sets a Session flag if a dependency is loaded.\nUseful if you want to make a map that has optional or even secret dependencies.\nFor instance, a map where you want to warn the player if another mod can interfere with the intended experience such as a visual mod.\nAlternatively, become Psycho Mantis and use this to make dialog or cutscenes only if another mod is currently active.
 triggers.LylyraHelper/DependencyTrigger.attributes.description.dependency=The name of the mod to check for. ex: LylyraHelper
 triggers.LylyraHelper/DependencyTrigger.attributes.description.flag=The flag to set if the dependency is found.
 triggers.LylyraHelper/DependencyTrigger.attributes.description.invert=If checked, sets the flag value to false instead of true.
@@ -321,13 +321,20 @@ triggers.LylyraHelper/DisableEntityPreservationTrigger.placements.name.main=Disa
 triggers.LylyraHelper/DisableEntityPreservationTrigger.placements.description.main=A trigger that once touched, disables the esoteric tech known as "Entity Preservation", a frame perfect trick that allows a player to die on the frame a temporarily existing entity spawns to bring it into the room upon respawn.\nVery useful if you are making a map with entities that spawn other entities, such as LylyraHelper's Slicers, FrostHelper's GrowBlocks, and many many more.
 triggers.LylyraHelper/DisableEntityPreservationTrigger.attributes.description.activate=If checked, disables Entity Preservation upon touching this trigger. If not checked, reenables Entity Preservation instead.
 
+#Set Cursed Status Trigger
+
+triggers.LylyraHelper/SSC2024/SetCursedStatusTrigger.placements.name.main=Cursed Status Trigger
+triggers.LylyraHelper/SSC2024/SetCursedStatusTrigger.placements.description.main=A trigger that "curses" the player with death upon the completion of their next dash, or removes the "cursed" status, depending on which state you set. Same cursed status as a cursed refill. Can be used to remove the cursed status for cutscenes and teleports.
+triggers.LylyraHelper/SSC2024/SetCursedStatusTrigger.attributes.description.curse=If checked, applies the Cursed status. If unchecked, removes the Cursed status.
+triggers.LylyraHelper/SSC2024/SetCursedStatusTrigger.attributes.description.oneTime=If checked, this trigger deletes itself upon being used. This will not stop the trigger from respawning if the room is reloaded or reentered.
 
 #Cursed Refill
 
 
 entities.LylyraHelper/SS2024/CursedRefill.placements.name.CursedRefill=Cursed Refill
-entities.LylyraHelper/SS2024/CursedRefill.placements.description.CursedRefill=A refill that "curses" the player with death upon the end of their dash, unless an Uncursed Refill is picked up beforehand.
+entities.LylyraHelper/SS2024/CursedRefill.placements.description.CursedRefill=A refill that "curses" the player with death upon the end of their dash, unless a method to uncurse (Uncursed Refill, SetCursedStatusTrigger) is found before then.
 entities.LylyraHelper/SS2024/CursedRefill.attributes.description.textureLocation=A filepath to folder containing the Cursed Refill texture files. See LylyraHelper's Graphics/Atlases/Gameplay/objects/LylyraHelper/ss2024/cursedRefill/ folder for a template of the images needed.
+entities.LylyraHelper/SS2024/CursedRefill.attributes.description.refillStamina=If stamina should be replenished upon collecting the Cursed Refill.
 
 #Uncursed Refill
 
@@ -335,3 +342,4 @@ entities.LylyraHelper/SS2024/UncursedRefill.placements.name.UncursedRefill=Uncur
 entities.LylyraHelper/SS2024/UncursedRefill.placements.description.UncursedRefill=A refill that can only be picked up if the player is under the effects of a curse from a Cursed Refill.
 entities.LylyraHelper/SS2024/UncursedRefill.attributes.description.oneUse=If checked, this refill will not respawn until the current room is reloaded / the player respawns.
 entities.LylyraHelper/SS2024/UncursedRefill.attributes.description.textureLocation=A filepath to folder containing the Cursed Refill texture files. See LylyraHelper's Graphics/Atlases/Gameplay/objects/LylyraHelper/ss2024/uncursedRefill/ folder for a template of the images needed.
+entities.LylyraHelper/SS2024/UncursedRefill.attributes.description.refillStamina=If stamina should be replenished upon collecting this Uncursed Refill.

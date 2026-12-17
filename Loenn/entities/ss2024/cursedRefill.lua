@@ -9,9 +9,10 @@ refill.placements = {
     {
         name = "CursedRefill",
         data = 
-			helpers.createPlacementData(1, {
+			helpers.createPlacementData(2, {
             oneUse = false,
-            textureLocation="objects/LylyraHelper/ss2024/cursedRefill"
+            textureLocation="objects/LylyraHelper/ss2024/cursedRefill",
+            refillStamina=false
         })
     }
 }

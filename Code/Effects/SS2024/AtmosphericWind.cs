@@ -111,7 +111,7 @@ public class AtmosphericWind : Backdrop
             if (Vertices == null)
                 return false;
             bool? threadedGl = CoreModule.Settings.ThreadedGL;
-            if ((threadedGl == null) || !(bool)threadedGl)
+            if ((!threadedGl.HasValue) || !(bool)threadedGl)
             {
                 VBuffer = new VertexBuffer(Engine.Graphics.GraphicsDevice, typeof (VertexPositionNormalTexture), Vertices.Length, BufferUsage.WriteOnly);
                 VBuffer.SetData<VertexPositionNormalTexture>(Vertices);

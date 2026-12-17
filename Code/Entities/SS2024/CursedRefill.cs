@@ -25,6 +25,7 @@ public class CursedRefill : Refill
     private static Random particleRandom = new Random();
     private static float ChanceOfParticle = 0.25f;
     private static LylyraHelperSession session => LylyraHelperModule.Session;
+    private bool RefillStamina;
 
     public CursedRefill(EntityData data, Vector2 offset) : base(data.Position + offset, false, false)
     {
@@ -53,8 +54,10 @@ public class CursedRefill : Refill
         outline.CenterOrigin();
         outline.Visible = false;
         oneUse = data.Bool("oneUse", false);
+        RefillStamina = data.Bool("refillStamina", false);
         respawnTimerField = typeof(Refill).GetField("respawnTimer", BindingFlags.Instance | BindingFlags.NonPublic);
     }
+
 
     public override void Added(Scene scene)
     {
@@ -86,6 +89,7 @@ public class CursedRefill : Refill
         respawnTimerField.SetValue(this, 2.5F);
         rsTimer = 2.5F;
         player.RefillDash();
+        if (RefillStamina) player.RefillStamina();
         sprite.Visible = false;
         outline.Visible = !oneUse;
     }

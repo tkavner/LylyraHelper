@@ -20,6 +20,7 @@ public class UncursedRefill : Refill
 
     private Color particleColor1 = Calc.HexToColor("ba3e48");
     private Color particleColor2 = Calc.HexToColor("a66096");
+    private readonly bool RefillStamina;
 
     private static LylyraHelperSession session => LylyraHelperModule.Session;
 
@@ -48,6 +49,7 @@ public class UncursedRefill : Refill
         {
             flash.Visible = false;
         };
+        RefillStamina = data.Bool("refillStamina", false);
         Add(outline = new Image(GFX.Game[$"{idleRefillStr}/outline"]));
         outline.CenterOrigin();
         outline.Visible = false;
@@ -91,6 +93,7 @@ public class UncursedRefill : Refill
         yield return null;
         SceneAs<Level>().Shake();
 
+        if (RefillStamina) player.RefillStamina();
         Depth = 8999;
         yield return 0.05f;
         float num = player.Speed.Angle();

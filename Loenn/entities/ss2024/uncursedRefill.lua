@@ -8,9 +8,10 @@ refill.depth = -100
 refill.placements = {
     {
         name = "UncursedRefill",
-        data = helpers.createPlacementData('1', {
+        data = helpers.createPlacementData('2', {
             oneUse = false,
-            textureLocation="objects/LylyraHelper/ss2024/uncursedRefill"
+            textureLocation="objects/LylyraHelper/ss2024/uncursedRefill",
+            refillStamina=false
         })
     }
 }
