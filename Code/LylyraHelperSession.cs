@@ -34,4 +34,6 @@ public class LylyraHelperSession : EverestModuleSession
     
     //kuwahara filtering
     public bool KuwaharaBlur { get; set; } = false;
+    
+    public bool ReverseRotateSpinners { get; set; } = false;
 }

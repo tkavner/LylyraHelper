@@ -1,5 +1,5 @@
 - Name: LylyraHelper
-  Version: 1.3.34
+  Version: 1.3.38
   DLL: bin/LylyraHelper.dll
   Dependencies:
     - Name: Everest

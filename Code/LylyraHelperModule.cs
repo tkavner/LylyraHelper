@@ -58,6 +58,7 @@ public class LylyraHelperModule : EverestModule
         DisableEntityPreservationTrigger.Load();
         
         KuwaharaBlurController.Load();
+        RotateSpinnerReverser.Load();
 
         //MOD INTEROP TESTING
         /*
@@ -91,6 +92,7 @@ public class LylyraHelperModule : EverestModule
         DisableEntityPreservationTrigger.Unload();
         
         KuwaharaBlurController.Unload();
+        RotateSpinnerReverser.Unload();
         
         LylyraHelperGFX.UnloadContent();
     }

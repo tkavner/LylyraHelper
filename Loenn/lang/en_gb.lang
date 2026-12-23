@@ -343,3 +343,12 @@ entities.LylyraHelper/SS2024/UncursedRefill.placements.description.UncursedRefil
 entities.LylyraHelper/SS2024/UncursedRefill.attributes.description.oneUse=If checked, this refill will not respawn until the current room is reloaded / the player respawns.
 entities.LylyraHelper/SS2024/UncursedRefill.attributes.description.textureLocation=A filepath to folder containing the Cursed Refill texture files. See LylyraHelper's Graphics/Atlases/Gameplay/objects/LylyraHelper/ss2024/uncursedRefill/ folder for a template of the images needed.
 entities.LylyraHelper/SS2024/UncursedRefill.attributes.description.refillStamina=If stamina should be replenished upon collecting this Uncursed Refill.
+
+#Rotate Spinner Reverser
+
+entities.LylyraHelper/RotateSpinnerReverser.placements.name.main=Rotate Spinner Reverser
+entities.LylyraHelper/RotateSpinnerReverser.placements.description.main=Reverses the direction vanilla blade and dust bunnies rotate whenever triggered.\nSupports multiple trigger modes such as toggling on dash, or matching the state of a flag.\n\nYou need one of these in every room you want to be able to swap directions on dust bunnies,\nalthough the effects of the reversal will persist even if you leave the room / enter a room without a Reverser.
+entities.LylyraHelper/RotateSpinnerReverser.attributes.description.flag=The session flag to trigger on. Only works in Match Flag mode. Works even if set to blank.
+entities.LylyraHelper/RotateSpinnerReverser.attributes.description.pauseFlag=If set, stops this Reverser from doing anything while active.
+entities.LylyraHelper/RotateSpinnerReverser.attributes.description.forceOffFlag=If set, returns all rotate spinners to their natural direction of rotation while the flag is active.
+entities.LylyraHelper/RotateSpinnerReverser.attributes.description.mode=What determines whether or not to reverse spinners.\n\nOnDash: Toggle the reversal of spinners on dash.\nMatch Flag: Reversal is active while the specified flag is active.
